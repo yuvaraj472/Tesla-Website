@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.bgvideo{
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+    position: fixed;
+    z-index: -1;
+}
+
+.navbar{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+}
+
+.navbar h1{
+    color: white;
+    font-size: 20px;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    margin: 0px 15px;
+}
+
+.title{
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.title p{
+    font-size: 12px;
+}
+
+.options{
+    text-align: center;
+    transform: translateY(250px);
+    text-decoration: none;
+    color: white;
+    margin: 15px 0px;
+}
+
+
+#button1{
+    background-color: rgba(255, 255, 255, 0.47);
+    color: black;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+#button2{
+    background-color: rgba(137, 43, 226, 0.463);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
+.TandC p{
+    font-size: 15px;
+    color: white;
+}
+
+.TandC a{
+    color: white;
+    font-size: 12px;
+}
